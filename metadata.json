@@ -1,0 +1,5 @@
+{
+  "name": "Remix: PixelClean AI",
+  "description": "Remove backgrounds and clean up product photos using natural language instructions powered by Gemini.",
+  "requestFramePermissions": []
+}
